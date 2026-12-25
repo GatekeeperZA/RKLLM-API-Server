@@ -44,7 +44,7 @@ RUN pip install --no-cache-dir \
     Pillow \
     prometheus-flask-exporter \
     prometheus-client \
-    neonize==0.10.0 \
+    neonize==0.15.0 \
     pyyaml
 
 # Docker CLI + compose plugin for the agent's shell tool (client only; mount
